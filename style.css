@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+
+#contenedor .card {
+  border-radius: 1rem;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#contenedor .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+
+.card-img-top {
+  border-bottom: 5px solid rgba(0,0,0,0.08);
+  transition: transform .4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+
+h1 {
+  color: #0a2e6c;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+
+.aparecer {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn .6s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
